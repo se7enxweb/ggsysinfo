@@ -352,3 +352,5 @@ GNU General Public License v2.0 (or any later version). See [LICENSE](LICENSE).
 ggsysinfo was written by Gaetano Giunta from 2008 to 2022 for eZ Publish, the content management system the
 Exponential legacy kernel grew out of, and was published as `gggeek/ggsysinfo`. Its contributors added the French
 translation and many fixes. 7x maintains it for Exponential 6.x.
+
+**Official status:** Officially Approved for Exponential 6.

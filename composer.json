@@ -36,6 +36,7 @@
         "gggeek/ggsysinfo": "self.version"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "installer-name": "ggsysinfo",
         "exponential-extension-name": "ggsysinfo",
         "ezpublish-legacy-extension-name": "ggsysinfo"
